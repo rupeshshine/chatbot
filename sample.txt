@@ -1,0 +1,8 @@
+input = {
+    "user_id":123,
+    "message":""
+}
+
+output = {
+    "response":"ai response"
+}

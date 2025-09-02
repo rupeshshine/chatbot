@@ -1,0 +1,67 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# === Virtual Environment ===
+venv/
+env/
+.venv/
+ENV/
+
+# === Logs & Caches ===
+*.log
+*.out
+*.err
+*.pid
+*.db
+*.sqlite3
+*.sqlite
+*.jsonl
+*.cache/
+.cache/
+*.pkl
+
+# === Jupyter / IPython ===
+.ipynb_checkpoints/
+.profile_default/
+ipython_config.py
+
+# === Chatbot Specific ===
+# Ignore training data artifacts
+*.model
+*.weights
+*.h5
+*.ckpt
+*.tflite
+*.onnx
+
+# Ignore conversation history or exported chats
+chats/
+history/
+*.conversation
+
+# === Environment & Secrets ===
+.env
+.env.*
+*.secret
+*.key
+*.pem
+*.crt
+*.creds
+*.config
+
+# === IDE / Editors ===
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# === OS Files ===
+.DS_Store
+Thumbs.db
